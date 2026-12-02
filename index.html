@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bright Bite – Become a Brushing Champion!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="tooth" viewBox="0 0 200 220">
+    <path d="M40 60C40 20 90 20 100 40C110 20 160 20 160 60C160 110 145 130 140 190C138 210 120 210 116 180C112 150 88 150 84 180C80 210 62 210 60 190C55 130 40 110 40 60Z" fill="#fff" stroke="#7ccbf5" stroke-width="6" stroke-linejoin="round"/>
+    <g class="eyes"><circle cx="78" cy="78" r="9" fill="#2b2d42"/><circle cx="122" cy="78" r="9" fill="#2b2d42"/><circle cx="81" cy="74" r="3" fill="#fff"/><circle cx="125" cy="74" r="3" fill="#fff"/></g>
+    <circle cx="62" cy="100" r="9" fill="#ffb3c6"/><circle cx="138" cy="100" r="9" fill="#ffb3c6"/>
+    <path d="M82 102Q100 124 118 102Z" fill="#e63950" stroke="#2b2d42" stroke-width="4" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+<div id="bg"></div>
+
+<section id="home" class="screen active">
+  <h1>Bright <span>Bite</span></h1>
+  <p class="tagline">Become a Brushing Champion!</p>
+  <svg class="hero bounce"><use href="#tooth"/></svg>
+  <p class="speech">Hi, I'm Tilly Tooth! Let's brush for 2 whole minutes!</p>
+  <button id="startBtn" class="btn big">▶ Start Game</button>
+</section>
+
+<section id="game" class="screen">
+  <div class="top">
+    <svg class="mini bounce"><use href="#tooth"/></svg>
+    <div class="speech" id="msg">Let's go!</div>
+  </div>
+  <h2 id="stageName">Upper Left</h2>
+  <div class="stageDots" id="dots"></div>
+  <div class="clock" id="clock">2:00</div>
+  <svg id="mouth" viewBox="0 0 300 250" role="img" aria-label="Mouth diagram showing the area to brush">
+    <rect x="4" y="10" width="292" height="232" rx="110" fill="#ff7b9c"/>
+    <ellipse cx="150" cy="126" rx="136" ry="102" fill="#8c1d3a"/>
+    <ellipse cx="150" cy="190" rx="52" ry="26" fill="#ff8fa3"/>
+    <g id="q0"></g><g id="q1"></g><g id="q2"></g><g id="q3"></g>
+    <g id="brush"><g class="scrub"><rect x="-4" y="-5" width="70" height="10" rx="5" fill="#4cc9f0"/><rect x="-34" y="-12" width="32" height="24" rx="6" fill="#ffd166"/><g fill="#06d6a0"><rect x="-30" y="-12" width="5" height="24"/><rect x="-20" y="-12" width="5" height="24"/><rect x="-10" y="-12" width="5" height="24"/></g></g></g>
+  </svg>
+  <div class="bar"><div id="fill"></div></div>
+  <div class="controls">
+    <button id="pauseBtn" class="btn">⏸ Pause</button>
+    <button id="restartBtn" class="btn alt">↻ Restart</button>
+  </div>
+  <div id="pauseOverlay" class="overlay hidden">
+    <h2>Paused</h2>
+    <button id="resumeBtn" class="btn big">▶ Resume</button>
+    <button id="restartBtn2" class="btn alt">↻ Restart</button>
+  </div>
+</section>
+
+<section id="win" class="screen">
+  <h1>Hooray!</h1>
+  <svg class="badge" viewBox="0 0 220 260" role="img" aria-label="Bright Bite Champion badge">
+    <path d="M70 150L40 250L80 232L100 255L120 160Z" fill="#ef476f"/><path d="M150 150L180 250L140 232L120 255L100 160Z" fill="#d63a60"/>
+    <circle cx="110" cy="105" r="92" fill="#ffd166" stroke="#f9a826" stroke-width="8"/>
+    <circle cx="110" cy="105" r="72" fill="#fff6d6" stroke="#f9a826" stroke-width="4"/>
+    <svg x="65" y="48" width="90" height="100"><use href="#tooth"/></svg>
+    <path d="M110 12l6 14 15 1-12 10 4 15-13-8-13 8 4-15-12-10 15-1z" fill="#ef476f"/>
+  </svg>
+  <h2 class="champ">Bright Bite Champion!</h2>
+  <p class="speech">You brushed all 4 sections for 2 whole minutes. Sparkly smile!</p>
+  <button id="againBtn" class="btn big">↻ Play Again</button>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
